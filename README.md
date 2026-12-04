@@ -13,28 +13,28 @@ PlayStation · Xbox · PC · Capture card · OBS · Android TV
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-2b2a30)
 ![Android TV](https://img.shields.io/badge/Android%20TV-Google%20TV-2b2a30)
 
-**[⬇️ التحميل · Download](#download)** · **[العربية](#ar)** · **[English](#en)**
+**[⬇️ التنزيل · Download](#download)** · **[العربية](#ar)** · **[English](#en)**
 
-<img src="docs/hero.png" width="900" alt="ترجمان وقت اللعب: الترجمة العربية فوق الإنجليزي، والشريط فوق · Tarjuman while playing: Arabic above the English subtitle, toolbar on top">
+<img src="docs/hero.png" width="900" alt="ترجمان أثناء اللعب: الترجمة العربية فوق النص الإنجليزي، وشريط الأدوات في الأعلى · Tarjuman while playing: Arabic above the English subtitle, toolbar on top">
 
 </div>
 
 <a id="download"></a>
 
-## ⬇️ التحميل · Download
+## ⬇️ التنزيل · Download
 
-| | الجهاز · Device | التحميل · Download |
+| | الجهاز · Device | التنزيل · Download |
 |:-:|---|---|
-| 💻 | **الكمبيوتر · PC**<br>Windows 10 / 11 (64-bit) | **[Tarjuman-Setup.exe](https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-Setup.exe)** |
-| 📺 | **التلفزيون · TV**<br>Android TV / Google TV | **[Tarjuman-TV.apk](https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-TV.apk)** |
+| 💻 | **الحاسوب · PC**<br>Windows 10 / 11 (64-bit) | **[Tarjuman-Setup.exe](https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-Setup.exe)** |
+| 📺 | **التلفاز · TV**<br>Android TV / Google TV | **[Tarjuman-TV.apk](https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-TV.apk)** |
 
-في التلفزيون، اكتب هذا العنوان في تطبيق Downloader · On your TV, type this address in Downloader:
+على التلفاز، اكتب هذا العنوان في تطبيق Downloader · On your TV, type this address in Downloader:
 
 ```
 https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-TV.apk
 ```
 
-ترجمان يحدّث نفسه، فتنزّله مرة وحدة بس. · Tarjuman updates itself, so you only download it once.
+يُحدِّث ترجمان نفسه تلقائيًا، فلا تحتاج إلى تنزيله إلا مرة واحدة. · Tarjuman updates itself, so you only download it once.
 
 ---
 
@@ -44,65 +44,65 @@ https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-TV.apk
 
 ## العربية
 
-### وش هو ترجمان؟
+### ما ترجمان؟
 
-ترجمان برنامج للكمبيوتر يترجم كلام الألعاب للعربي وأنت تلعب. أول ما تطلع الترجمة الإنجليزية في اللعبة، ترجمان يقرأها من الصورة ويعرض فوقها ترجمة عربية واضحة، بنفس حجمها وبألوان أسماء الشخصيات. كل شي يشتغل على جهازك، بدون اشتراك.
+ترجمان برنامج للحاسوب يترجم حوارات الألعاب إلى العربية في أثناء اللعب. فبمجرد ظهور الترجمة الإنجليزية في اللعبة، يقرؤها ترجمان من الصورة ويعرض فوقها ترجمة عربية واضحة، بالحجم نفسه وبألوان أسماء الشخصيات. ويعمل كل شيء على جهازك، دون أي اشتراك.
 
-### وش يقدر يسوي
+### المزايا
 
-- 🎮 **بلايستيشن 5 و 4:** تلعب داخل ترجمان عن طريق اللعب عن بُعد، بدقة لين 1080p و 60 إطار، وبيد التحكم حقتك.
-- 🟩 **Xbox والكمبيوتر:** تختار نافذة اللعبة (Xbox Cloud، أو اللعب عن بُعد، أو أي لعبة كمبيوتر)، والترجمة تطلع فوقها.
-- 🎥 **كابتشر كارد:** توصّل جهازك بكابتشر كارد (مثل Elgato)، وتلعب داخل ترجمان بالصورة والصوت، وتختار الدقة والفريمات بنفسك.
-- 📡 **OBS:** تبث في OBS؟ الترجمة العربية تطلع في بثك كمصدر متصفح (Browser Source).
-- 📺 **التلفزيون:** تطبيق Tarjuman TV يعرض الترجمة فوق اللعبة على تلفزيون Android TV أو Google TV.
-- 🗣️ **عربي واضح:** ترجمة بالذكاء الاصطناعي على جهازك، بالفصحى، تفهم عامية الشوارع وتترجم المعنى مو كلمة كلمة.
-- 🎨 **نفس شكل اللعبة:** أسماء المتكلمين بألوانها، والسطر الجاي بالرمادي، والتعليمات والمهمة كل وحدة بمكانها.
-- 🧠 **يتعلم معك:** كل لعبة لها حزمة ترجمة، وأي سطر تصححه مرة يبقى صح.
-- ⚙️ **إعدادات وأنت تلعب:** تغيّر الحجم والخط والمكان، وتشغّل وتطفّي أي جزء، بدون ما توقف اللعب.
-- 🔒 **خاص:** كل شي على جهازك، وولا سطر يطلع للإنترنت.
+- 🎮 **بلايستيشن 5 و4:** العب داخل ترجمان عبر خدمة اللعب عن بُعد، بدقة تصل إلى 1080p و60 إطارًا في الثانية، وبيد التحكم الخاصة بك.
+- 🟩 **Xbox والحاسوب:** اختر نافذة اللعبة (Xbox Cloud، أو اللعب عن بُعد، أو أي لعبة على الحاسوب)، فتظهر الترجمة فوقها.
+- 🎥 **بطاقة الالتقاط (كابتشر كارد):** صِل جهازك ببطاقة التقاط (مثل Elgato)، والعب داخل ترجمان بالصورة والصوت، مع اختيار الدقة وعدد الإطارات بنفسك.
+- 📡 **OBS:** أتبثّ عبر OBS؟ تظهر الترجمة العربية في بثك بوصفها مصدر متصفح (Browser Source).
+- 📺 **التلفاز:** يعرض تطبيق Tarjuman TV الترجمة فوق اللعبة على أجهزة Android TV وGoogle TV.
+- 🗣️ **عربية واضحة:** ترجمة بالذكاء الاصطناعي على جهازك، بالعربية الفصحى، تفهم اللغة العامية وتنقل المعنى لا الألفاظ حرفيًا.
+- 🎨 **بأسلوب اللعبة نفسه:** تحتفظ أسماء المتحدثين بألوانها، ويظهر السطر التالي باللون الرمادي، وتبقى التعليمات والمهمات كلٌّ في موضعه.
+- 🧠 **يتعلّم معك:** لكل لعبة حزمة ترجمة خاصة بها، وأي سطر تصحّحه مرة يبقى صحيحًا.
+- ⚙️ **الإعدادات في أثناء اللعب:** غيّر الحجم والخط والموضع، وشغّل أي جزء أو أوقفه، دون أن تتوقف عن اللعب.
+- 🔒 **الخصوصية:** يبقى كل شيء على جهازك، ولا يُرسَل أي سطر إلى الإنترنت.
 
-### صور
+### لقطات من البرنامج
 
 <div align="center">
 <img src="docs/home.png" width="880" alt="الشاشة الرئيسية: العب GTA VI على PlayStation 5">
-<br><sub>الشاشة الرئيسية: جملة وحدة وزر واحد</sub>
+<br><sub>الشاشة الرئيسية: جملة واحدة وزر واحد</sub>
 <br><br>
-<img src="docs/playing.png" width="880" alt="الإعدادات فوق اللعبة وأنت تلعب">
-<br><sub>الإعدادات وأنت تلعب، بدون ما توقف اللعبة</sub>
+<img src="docs/playing.png" width="880" alt="الإعدادات فوق اللعبة في أثناء اللعب">
+<br><sub>الإعدادات في أثناء اللعب، دون إيقاف اللعبة</sub>
 <br><br>
-<img src="docs/settings.png" width="435" alt="إعدادات الترجمة"> <img src="docs/devices.png" width="435" alt="أجهزتي: البلايستيشن والتلفزيون">
+<img src="docs/settings.png" width="435" alt="إعدادات الترجمة"> <img src="docs/devices.png" width="435" alt="أجهزتي: البلايستيشن والتلفاز">
 <br><sub>إعدادات الترجمة، وأجهزتك</sub>
 </div>
 
-### كيف تبدأ
+### طريقة البدء
 
-1. نزّل **Tarjuman-Setup.exe** وثبّته، وافتح ترجمان.
-2. اختر جهازك من الجملة: «العب GTA VI على …».
-   - **البلايستيشن:** فعّل في الجهاز: الإعدادات ← النظام ← اللعب عن بُعد ← تمكين اللعب عن بُعد. بعدها سجّل دخول بحساب PlayStation في ترجمان، واربط الجهاز بالرمز. هذا مرة وحدة بس.
-   - **Xbox أو الكمبيوتر:** شغّل اللعبة (لعبة الكمبيوتر بنافذة أو «ملء الشاشة بدون حواف»)، واختر نافذتها.
-   - **كابتشر كارد:** وصّله، واختره من القائمة.
-3. أول مرة ترجمان ينزّل محرك الترجمة الذكية (حوالي 5 جيجا)، ولين يخلص يترجم بالمترجم العادي.
-4. اضغط الزر الذهبي، والعب.
+1. نزّل **Tarjuman-Setup.exe** وثبّته، ثم افتح ترجمان.
+2. اختر جهازك من الجملة في الشاشة الرئيسية: «العب GTA VI على …».
+   - **البلايستيشن:** فعّل على الجهاز: الإعدادات ← النظام ← اللعب عن بُعد ← تمكين اللعب عن بُعد. ثم سجّل الدخول بحساب PlayStation في ترجمان، واربط الجهاز بالرمز. ولا تحتاج إلى ذلك إلا مرة واحدة.
+   - **Xbox أو الحاسوب:** شغّل اللعبة (لعبة الحاسوب في نافذة أو بوضع «ملء الشاشة بلا حواف»)، ثم اختر نافذتها.
+   - **بطاقة الالتقاط:** صِلها بالحاسوب، ثم اخترها من القائمة.
+3. في التشغيل الأول، ينزّل ترجمان محرك الترجمة الذكية (نحو 5 غيغابايت)، ويستخدم المترجم العادي حتى يكتمل التنزيل.
+4. اضغط الزر الذهبي، وابدأ اللعب.
 
-### التلفزيون
+### التلفاز
 
-1. في التلفزيون ثبّت **Downloader** (من AFTVnews) من Google Play.
-2. افتحه، واكتب العنوان اللي فوق، واسمح بالتثبيت.
-3. افتح **Tarjuman TV**، ويطلع لك رمز من 6 أرقام.
-4. في ترجمان على الكمبيوتر: «⋯» ← أجهزتي ← التلفزيون، اضغط «دوّر على التلفزيون» واكتب الرمز.
+1. ثبّت على التلفاز تطبيق **Downloader** (من AFTVnews) من متجر Google Play.
+2. افتحه، واكتب العنوان المذكور أعلاه، ثم اسمح بالتثبيت.
+3. افتح **Tarjuman TV**، فيظهر لك رمز من 6 أرقام.
+4. في ترجمان على الحاسوب، افتح «⋯» ← «أجهزتي» ← «التلفزيون»، واضغط «دوّر على التلفزيون»، ثم اكتب الرمز.
 
 ### OBS
 
-1. في ترجمان: «⋯» ← أجهزتي ← OBS، شغّله وانسخ الرابط.
-2. في OBS: أضف مصدر **Browser** بالرابط، بعرض 1920 وارتفاع 1080، فوق اللعبة.
-3. جنب «Start Virtual Camera» اضغط ⚙، وخل «Output Type» على «Source» واختر الكابتشر كارد، وبعدها اضغط «Start Virtual Camera».
-4. في ترجمان اختر «كابتشر كارد» ← «OBS»، واضغط الزر.
+1. في ترجمان، افتح «⋯» ← «أجهزتي» ← «OBS»، وفعّله، ثم انسخ الرابط.
+2. في OBS، أضف مصدرًا من نوع **Browser** بهذا الرابط، بعرض 1920 وارتفاع 1080، فوق مصدر اللعبة.
+3. بجانب «Start Virtual Camera» اضغط ⚙، واضبط «Output Type» على «Source»، واختر بطاقة الالتقاط، ثم اضغط «Start Virtual Camera».
+4. في ترجمان، اختر «كابتشر كارد» ثم «كاميرا OBS»، واضغط الزر.
 
 ### المتطلبات
 
-- ويندوز 10 أو 11 (64 بت)
-- كرت شاشة NVIDIA للترجمة الذكية (ننصح فيه)
-- الجهاز والكمبيوتر والتلفزيون على نفس شبكة البيت
+- نظام ويندوز 10 أو 11 (64 بت)
+- بطاقة رسوميات من NVIDIA للترجمة الذكية (يُنصح بها)
+- أن يكون الجهاز والحاسوب والتلفاز متصلة بشبكة المنزل نفسها
 
 </div>
 
@@ -164,7 +164,7 @@ Tarjuman is a PC app that translates your games into Arabic while you play. The 
 1. In Tarjuman, go to **⋯ › Devices › OBS**, turn it on and copy the link.
 2. In OBS, add a **Browser** source with the link, 1920 wide and 1080 high, above the game.
 3. Next to **Start Virtual Camera**, press ⚙, set **Output Type** to **Source** and pick your capture card. Then press **Start Virtual Camera**.
-4. In Tarjuman, pick **Capture card › OBS** and press the button.
+4. In Tarjuman, pick **Capture card › OBS camera** and press the button.
 
 ### Requirements
 
@@ -174,8 +174,8 @@ Tarjuman is a PC app that translates your games into Arabic while you play. The 
 
 ---
 
-## 🙏 مبني على · Built with
+## 🙏 بُني باستخدام · Built with
 
 [chiaki-ng](https://github.com/streetpea/chiaki-ng) (streaming engine) · [llama.cpp](https://github.com/ggml-org/llama.cpp) and Gemma (AI translation) · [OPUS-MT](https://github.com/Helsinki-NLP/Opus-MT) · [pyremoteplay](https://github.com/ktnrg45/pyremoteplay) · [Cairo](https://github.com/Gue3bara/Cairo) and [IBM Plex Sans Arabic](https://github.com/IBM/plex) · Qt for Python
 
-<sub>ترجمان مو تابع لـ Sony Interactive Entertainment أو Microsoft أو أي ناشر ألعاب. · Tarjuman is not affiliated with Sony Interactive Entertainment, Microsoft or any game publisher.</sub>
+<sub>ترجمان غير تابع لشركة Sony Interactive Entertainment ولا لشركة Microsoft ولا لأي ناشر ألعاب. · Tarjuman is not affiliated with Sony Interactive Entertainment, Microsoft or any game publisher.</sub>
