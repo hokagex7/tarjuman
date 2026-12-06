@@ -26,9 +26,15 @@ PlayStation · Xbox · PC · Capture card · OBS · Android TV
 | | الجهاز · Device | التنزيل · Download |
 |:-:|---|---|
 | 💻 | **الحاسوب · PC**<br>Windows 10 / 11 (64-bit) | **[Tarjuman-Setup.exe](https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-Setup.exe)** |
-| 📺 | **التلفاز · TV**<br>Android TV / Google TV | **[Tarjuman-TV.apk](https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-TV.apk)** |
+| 📺 | **التلفاز · TV**<br>Android TV / Google TV | **[Tarjuman-TV.apk](https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-TV.apk)**<br>Downloader: **5406920** |
 
-على التلفاز، اكتب هذا العنوان في تطبيق Downloader · On your TV, type this address in Downloader:
+على التلفاز، افتح تطبيق Downloader واكتب هذا الرقم · On your TV, open Downloader and type this code:
+
+```
+5406920
+```
+
+أو اكتب الرابط كاملًا · Or type the full address:
 
 ```
 https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-TV.apk
@@ -87,7 +93,7 @@ https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-TV.apk
 ### التلفاز
 
 1. ثبّت على التلفاز تطبيق **Downloader** (من AFTVnews) من متجر Google Play.
-2. افتحه، واكتب العنوان المذكور أعلاه، ثم اسمح بالتثبيت.
+2. افتحه، واكتب الرقم **5406920** في خانة العنوان واضغط Go، ثم اسمح بالتثبيت.
 3. افتح **Tarjuman TV**، فيظهر لك رمز من 6 أرقام.
 4. في ترجمان على الحاسوب، افتح «⋯» ← «أجهزتي» ← «التلفزيون»، واضغط «دوّر على التلفزيون»، ثم اكتب الرمز.
 
@@ -155,7 +161,7 @@ Tarjuman is a PC app that translates your games into Arabic while you play. The 
 ### Set up the TV
 
 1. On your TV, install **Downloader** by AFTVnews from Google Play.
-2. Open it, type the address above, and allow the install.
+2. Open it, type the code **5406920** in the address box, press **Go**, and allow the install.
 3. Open **Tarjuman TV**. It shows a 6-digit code.
 4. In Tarjuman on your PC, go to **⋯ › Devices › TV**, press **Find my TV** and type the code.
 
