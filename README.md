@@ -60,7 +60,7 @@ https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-TV.apk
 - 🟩 **Xbox والحاسوب:** اختر نافذة اللعبة (Xbox Cloud، أو اللعب عن بُعد، أو أي لعبة على الحاسوب)، فتظهر الترجمة فوقها.
 - 🎥 **بطاقة الالتقاط (كابتشر كارد):** صِل جهازك ببطاقة التقاط (مثل Elgato)، والعب داخل ترجمان بالصورة والصوت، مع اختيار الدقة وعدد الإطارات بنفسك.
 - 📡 **OBS:** أتبثّ عبر OBS؟ تظهر الترجمة العربية في بثك بوصفها مصدر متصفح (Browser Source).
-- 📺 **التلفاز:** يعرض تطبيق Tarjuman TV الترجمة فوق اللعبة على أجهزة Android TV وGoogle TV.
+- 📺 **التلفاز:** يعرض تطبيق Tarjuman TV الترجمة فوق اللعبة على أجهزة Android TV وGoogle TV، بالشكل نفسه الذي تختاره على الحاسوب، مع ترجمة التعليمات والمهمة.
 - 🗣️ **عربية واضحة:** ترجمة بالذكاء الاصطناعي على جهازك، بالعربية الفصحى، تفهم اللغة العامية وتنقل المعنى لا الألفاظ حرفيًا.
 - 🎨 **بأسلوب اللعبة نفسه:** تحتفظ أسماء المتحدثين بألوانها، ويظهر السطر التالي باللون الرمادي، وتبقى التعليمات والمهمات كلٌّ في موضعه.
 - 🧠 **يتعلّم معك:** لكل لعبة حزمة ترجمة خاصة بها، وأي سطر تصحّحه مرة يبقى صحيحًا.
@@ -96,6 +96,7 @@ https://github.com/hokagex7/tarjuman/releases/latest/download/Tarjuman-TV.apk
 2. افتحه، واكتب الرقم **5406920** في خانة العنوان واضغط Go، ثم اسمح بالتثبيت.
 3. افتح **Tarjuman TV**، فيظهر لك رمز من 6 أرقام.
 4. في ترجمان على الحاسوب، افتح «⋯» ← «أجهزتي» ← «التلفزيون»، واضغط «دوّر على التلفزيون»، ثم اكتب الرمز.
+5. لتغيير شكل الترجمة على التلفاز، افتح «⋯» ← «شكل الترجمة» في ترجمان على الحاسوب، فيظهر التغيير على التلفاز فورًا.
 
 ### OBS
 
@@ -128,7 +129,7 @@ Tarjuman is a PC app that translates your games into Arabic while you play. The 
 - 🟩 **Xbox & PC:** pick the game window (Xbox Cloud, Remote Play, or any PC game) and the subtitles appear on top of it.
 - 🎥 **Capture card:** connect your console to a capture card (like Elgato) and play inside Tarjuman with picture and sound. You choose the resolution and frame rate.
 - 📡 **OBS:** streaming in OBS? The Arabic subtitles go into your stream as a Browser Source.
-- 📺 **TV:** the Tarjuman TV app shows the subtitles over the game on your Android TV or Google TV.
+- 📺 **TV:** the Tarjuman TV app shows the subtitles over the game on your Android TV or Google TV, in the same style you pick on your PC, including help messages and mission objectives.
 - 🗣️ **Clear Arabic:** AI translation on your PC, in Modern Standard Arabic (فصحى). It understands street slang and translates the meaning, not word by word.
 - 🎨 **Looks like the game:** speaker names keep their colors, the next line is grey, and help messages and mission objectives each stay in their place.
 - 🧠 **Learns with you:** every game has its own translation pack. Fix a line once and it stays fixed.
@@ -164,6 +165,7 @@ Tarjuman is a PC app that translates your games into Arabic while you play. The 
 2. Open it, type the code **5406920** in the address box, press **Go**, and allow the install.
 3. Open **Tarjuman TV**. It shows a 6-digit code.
 4. In Tarjuman on your PC, go to **⋯ › Devices › TV**, press **Find my TV** and type the code.
+5. To change how the subtitles look on the TV, open **⋯ › Subtitle style** in Tarjuman on your PC. Changes show on the TV right away.
 
 ### OBS
 
